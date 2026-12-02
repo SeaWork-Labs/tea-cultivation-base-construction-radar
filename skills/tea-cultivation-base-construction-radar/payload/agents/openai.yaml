@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "茶叶种植基地建设招投标商机雷达"
+display_name_en: "Tea Cultivation Base Construction Opportunity Radar"
+short_description: "查询茶园、茶叶生产及育苗基地新建改造和生产配套建设商机"
+description: "查询茶叶种植基地建设招采线索，按茶叶生产用途和基地实体建设证据区分主体建设、待核验综合项目、配套设备服务与造林绿化、茶旅景观、种植养护、茶叶采购、孤立茶苗农资设备及加工项目噪声；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $tea-cultivation-base-construction-radar 查询茶叶种植基地建设商机，并保留茶园类型、面积、梯地土壤、灌排水肥、道路运输、防霜防控、金额及验收范围的核验状态。"
+examples_zh:
+  - "查全国近30天茶叶种植基地建设项目，先看第1页。"
+  - "查福建生态茶园、高标准茶园和低产茶园改造建设商机。"
+  - "分析近6个月茶叶种植基地建设中标线索，说明茶园类型、面积、改造内容、灌排防霜和金额口径。"
+examples_en:
+  - "Find nationwide tea cultivation base construction opportunities from the past 30 days, starting with page one."
+  - "Find ecological, high-standard and low-yield tea garden renovation opportunities in Fujian."
+  - "Analyze six months of tea base construction awards by garden type, area, renovation, irrigation, frost protection and amount basis."
+interface:
+  display_name: "茶叶种植基地建设招投标商机雷达"
+  short_description: "查询茶园、茶叶生产及育苗基地新建改造和生产配套建设商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $tea-cultivation-base-construction-radar 查询茶叶种植基地建设商机。"
